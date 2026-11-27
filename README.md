@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/baslik.svg" alt="Hi, I'm Okan · Computer Engineer · Founder of Moksoft · Mobile & web apps">
+  <img src="assets/baslik-v2.svg" alt="Hi, I'm Okan · Computer Engineer · Founder of Moksoft · Mobile & web apps">
 </p>
 
 <img align="right" src="assets/nutmeg.svg" width="140" alt="Nutmeg the squirrel cycling through its moods">
