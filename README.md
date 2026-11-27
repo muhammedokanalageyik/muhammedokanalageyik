@@ -1,4 +1,8 @@
-### Hi, I'm Okan 👋
+<p align="center">
+  <img src="assets/baslik.svg" alt="Hi, I'm Okan · Native iOS & Android apps · Web platforms with Next.js & .NET · Tiny Mac tools like Nutmeg">
+</p>
+
+<img align="right" src="assets/nutmeg.svg" width="140" alt="Nutmeg the squirrel cycling through its moods">
 
 I run **[Moksoft](https://moksoft.com/)**, a small studio building mobile apps, web platforms and handy tools.
 

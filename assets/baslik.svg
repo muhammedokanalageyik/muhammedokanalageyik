@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="56" viewBox="0 0 640 56">
+<style>
+text{font:600 26px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#D2691E}
+@keyframes g0{0%{opacity:0}0.00%{opacity:0}0.50%{opacity:1}24.00%{opacity:1}25.00%{opacity:0}100%{opacity:0}}
+@keyframes w0{0%{width:0}0.00%{width:0}11.25%{width:640px}100%{width:640px}}
+.l0{animation:g0 14s linear infinite} .c0{animation:w0 14s steps(40,end) infinite}
+@keyframes g1{0%{opacity:0}25.00%{opacity:0}25.50%{opacity:1}49.00%{opacity:1}50.00%{opacity:0}100%{opacity:0}}
+@keyframes w1{0%{width:0}25.00%{width:0}36.25%{width:640px}100%{width:640px}}
+.l1{animation:g1 14s linear infinite} .c1{animation:w1 14s steps(40,end) infinite}
+@keyframes g2{0%{opacity:0}50.00%{opacity:0}50.50%{opacity:1}74.00%{opacity:1}75.00%{opacity:0}100%{opacity:0}}
+@keyframes w2{0%{width:0}50.00%{width:0}61.25%{width:640px}100%{width:640px}}
+.l2{animation:g2 14s linear infinite} .c2{animation:w2 14s steps(40,end) infinite}
+@keyframes g3{0%{opacity:0}75.00%{opacity:0}75.50%{opacity:1}99.00%{opacity:1}100.00%{opacity:0}100%{opacity:0}}
+@keyframes w3{0%{width:0}75.00%{width:0}86.25%{width:640px}100%{width:640px}}
+.l3{animation:g3 14s linear infinite} .c3{animation:w3 14s steps(40,end) infinite}
+
+
+</style>
+<clipPath id="k0"><rect class="c0" x="0" y="0" height="60" width="0"/></clipPath><text class="l0" x="0" y="38" clip-path="url(#k0)">Hi, I'm Okan 👋</text>
+<clipPath id="k1"><rect class="c1" x="0" y="0" height="60" width="0"/></clipPath><text class="l1" x="0" y="38" clip-path="url(#k1)">Native iOS &amp; Android apps 📱</text>
+<clipPath id="k2"><rect class="c2" x="0" y="0" height="60" width="0"/></clipPath><text class="l2" x="0" y="38" clip-path="url(#k2)">Web platforms with Next.js &amp; .NET 🌐</text>
+<clipPath id="k3"><rect class="c3" x="0" y="0" height="60" width="0"/></clipPath><text class="l3" x="0" y="38" clip-path="url(#k3)">Tiny Mac tools like Nutmeg 🐿️</text>
+</svg>
