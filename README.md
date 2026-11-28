@@ -13,7 +13,7 @@ mobile apps, web platforms and tools.
 - 🏗️ **[ProjemeDair](https://projemedair.com/)**: a construction and building-materials marketplace
   (architectural projects, materials, BIM models, logistics) · *project manager*
 - 🎓 **[KAF Eğitim](https://kafegitim.com/)**: an education platform · *project manager*
-- 🐿️ **[Nutmeg](https://github.com/muhammedokanalageyik/nutmeg)**: a small open-source macOS menu bar app
+- 🐿️ **[Nutmeg](https://github.com/muhammedokanalageyik/nutmeg-releases)**: a small menu bar / tray app for macOS and Windows
   that keeps an eye on memory and disk
 
 **Skills**
